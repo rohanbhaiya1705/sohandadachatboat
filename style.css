@@ -1,0 +1,62 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #e0f7ff;
+}
+
+/* Glass AI Card */
+.container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 20px rgba(0,255,255,0.3);
+}
+
+/* AI Neon Heading */
+h1 {
+    text-align: center;
+    color: cyan;
+    text-shadow: 0 0 10px cyan, 0 0 20px cyan;
+}
+
+/* Input AI Style */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #111;
+    color: cyan;
+    box-shadow: 0 0 10px rgba(0,255,255,0.4);
+}
+
+/* Neon Button */
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 10px;
+    border: none;
+    background: black;
+    color: cyan;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px cyan;
+}
+
+button:hover {
+    background: cyan;
+    color: black;
+    box-shadow: 0 0 25px cyan;
+    transform: scale(1.05);
+}
